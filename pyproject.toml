@@ -17,6 +17,7 @@ bundle = "scripts.bundle:main"
 exp = "scripts.exp:main"
 det = "scripts.determinism:main"
 validate = "scripts.validate:main"
+viva = "scripts.viva:main"
 
 [build-system]
 requires = ["hatchling"]
